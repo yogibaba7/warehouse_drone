@@ -1,0 +1,8 @@
+
+Part 2: Machine Learning Model (Classification)
+
+In this module, I trained an image classifier to categorize warehouse objects into three relevant categories: fragile, heavy, and hazardous. The goal of this part was to demonstrate the ability to build and train a working machine learning model, rather than building a perfect real-world classifier. I used a dataset prepared from CIFAR-10 images and mapped them into three warehouse-style categories. The dataset was organized into train and validation folders using ImageFolder format.
+
+For training, I implemented a CNN using transfer learning with MobileNetV2. MobileNetV2 was selected because it is lightweight and CPU-friendly, which makes training faster without requiring a GPU. The final classifier layer was replaced to match the three categories. I trained the model for a small number of epochs and evaluated it using standard classification metrics.
+
+The model performance was measured using accuracy, precision, recall, and a confusion matrix. A performance report was generated and saved. Finally, I created an inference script to predict new images and save output images with the predicted label.

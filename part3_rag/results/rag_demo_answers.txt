@@ -1,0 +1,58 @@
+RAG DEMO OUTPUT (Queries + Answers)
+==========================================================================================
+
+Q1: How should the robot handle fragile items?
+------------------------------------------------------------------------------------------
+FINAL ANSWER:
+Answer based on documentation:
+
+Fragile Item Handling Guidelines - Always use low gripper force mode when handling fragile items. - Move at slow speed (<= 0.3 m/s). - Avoid sudden acceleration and sharp turns. - Keep fragile items upright when possible. - If the item has "FRAGILE" label, prioritize soft grip pads. - Use two-point support for glass or thin plastic packaging.
+
+
+
+==========================================================================================
+
+Q2: What's the maximum weight capacity for gripper arm?
+------------------------------------------------------------------------------------------
+FINAL ANSWER:
+Answer based on documentation:
+
+Gripper Arm Specifications - Max load capacity: 8 kg - Recommended max load for fragile items: 2 kg - Gripper opening range: 2 cm to 18 cm - Grip force modes: low, medium, high - High force mode should not be used on fragile items.
+
+
+
+==========================================================================================
+
+Q3: What safety checks are needed before moving hazardous materials?
+------------------------------------------------------------------------------------------
+FINAL ANSWER:
+Answer based on documentation:
+
+Hazardous Material Handling Guidelines - Hazardous items require safety mode ON. - Robot must maintain a 1 meter clearance from humans. - Always confirm container seal and label visibility. - Do not shake or tilt hazardous containers. - Stop operation immediately if leakage is detected. - Use dedicated hazardous zone routes.
+
+
+
+==========================================================================================
+
+Q4: How should pallets be handled?
+------------------------------------------------------------------------------------------
+FINAL ANSWER:
+Answer based on documentation:
+
+Pallet Handling Instructions - Pallets are treated as large rigid objects. - Approach pallet from front side only. - Ensure pallet is not damaged before lifting. - Use pallet alignment routine before pickup. - Maintain slow turning speed when pallet is loaded.
+
+
+
+==========================================================================================
+
+Q5: What to do if camera feed is noisy?
+------------------------------------------------------------------------------------------
+FINAL ANSWER:
+Answer based on documentation:
+
+Sensor Troubleshooting Guide - If depth sensor fails, switch to RGB-only mode. - If camera feed is noisy, check lighting conditions. - If object edges are not detected, reduce motion blur. - If ultrasonic sensors show false positives, recalibrate.
+
+
+
+==========================================================================================
+

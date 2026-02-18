@@ -1,0 +1,7 @@
+Hazardous Material Handling Guidelines
+- Hazardous items require safety mode ON.
+- Robot must maintain a 1 meter clearance from humans.
+- Always confirm container seal and label visibility.
+- Do not shake or tilt hazardous containers.
+- Stop operation immediately if leakage is detected.
+- Use dedicated hazardous zone routes.

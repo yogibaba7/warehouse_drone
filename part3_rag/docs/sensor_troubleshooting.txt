@@ -1,0 +1,5 @@
+Sensor Troubleshooting Guide
+- If depth sensor fails, switch to RGB-only mode.
+- If camera feed is noisy, check lighting conditions.
+- If object edges are not detected, reduce motion blur.
+- If ultrasonic sensors show false positives, recalibrate.

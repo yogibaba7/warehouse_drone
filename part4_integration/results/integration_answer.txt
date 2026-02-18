@@ -1,0 +1,16 @@
+INTEGRATION DEMO OUTPUT
+================================================================================
+
+Predicted Class: heavy
+
+User Question: how we can handle fragile items?
+
+Final Query Sent to RAG:
+how we can handle fragile items? This item is classified as heavy.
+
+FINAL ANSWER:
+Answer based on documentation:
+
+Fragile Item Handling Guidelines - Always use low gripper force mode when handling fragile items. - Move at slow speed (<= 0.3 m/s). - Avoid sudden acceleration and sharp turns. - Keep fragile items upright when possible. - If the item has "FRAGILE" label, prioritize soft grip pads. - Use two-point support for glass or thin plastic packaging.
+
+

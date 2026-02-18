@@ -1,0 +1,7 @@
+Robot Safety Pre-Check
+Before any task:
+1. Check battery > 30%
+2. Check gripper calibration status
+3. Ensure obstacle sensors are active
+4. Confirm emergency stop is reachable
+5. Verify load capacity based on current tool

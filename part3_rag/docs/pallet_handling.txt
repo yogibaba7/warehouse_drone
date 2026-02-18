@@ -1,0 +1,6 @@
+Pallet Handling Instructions
+- Pallets are treated as large rigid objects.
+- Approach pallet from front side only.
+- Ensure pallet is not damaged before lifting.
+- Use pallet alignment routine before pickup.
+- Maintain slow turning speed when pallet is loaded.

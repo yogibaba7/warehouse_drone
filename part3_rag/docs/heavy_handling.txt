@@ -1,0 +1,6 @@
+Heavy Item Handling Guidelines
+- Heavy items must be lifted using high torque mode.
+- Ensure the robot arm is centered before lifting.
+- Do not exceed 8 kg load for standard gripper.
+- Use slow lift motion and stable base stance.
+- If the item is > 6 kg, use a safety check before movement.

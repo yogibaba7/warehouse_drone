@@ -1,0 +1,10 @@
+Part 4: Integration (OpenCV + ML + RAG)
+
+In this optional integration module, I connected all three components into a single prototype pipeline. The system demonstrates an end-to-end workflow for a warehouse robot. First, the OpenCV module detects an object in an input image by locating rectangular boundaries and generating a bounding box. The detected object region is then cropped from the original image.
+
+Next, the cropped object image is passed to the trained MobileNetV2 classifier. The model predicts one of the three categories: fragile, heavy, or hazardous. This predicted category represents the type of handling required for the object.
+
+Finally, the predicted category is used to form a query for the RAG system. For example, if the model predicts “fragile”, the system automatically queries the knowledge base for instructions such as “How should fragile items be handled?”. The RAG pipeline retrieves relevant documentation chunks and generates a final answer containing safety protocols and recommended handling instructions.
+
+This integration demonstrates how classical computer vision, machine learning classification, and retrieval-based question answering can be combined into a practical robotics prototype.
+

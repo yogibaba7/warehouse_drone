@@ -1,0 +1,6 @@
+Forklift Zone Safety Rules
+- Robot must not enter forklift zones during active forklift operation.
+- Use warning lights when crossing shared zones.
+- Reduce speed to 0.2 m/s in shared zones.
+- Stop if forklift is detected within 3 meters.
+

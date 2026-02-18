@@ -1,0 +1,5 @@
+Conveyor Interaction Rules
+- Robot must synchronize pickup timing with conveyor speed.
+- Avoid picking items with unstable orientation.
+- If item is moving too fast, wait for next cycle.
+- Use safe distance from conveyor edges.

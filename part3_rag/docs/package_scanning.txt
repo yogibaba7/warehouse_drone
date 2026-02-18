@@ -1,0 +1,5 @@
+Package Scanning Procedure
+- Robot camera should capture top label.
+- OCR module reads "FRAGILE", "HEAVY", "HAZARDOUS".
+- If label is missing, classify based on weight sensor + size.
+- If OCR confidence < 0.6, request manual confirmation.

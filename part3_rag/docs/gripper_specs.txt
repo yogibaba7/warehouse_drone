@@ -1,0 +1,6 @@
+Gripper Arm Specifications
+- Max load capacity: 8 kg
+- Recommended max load for fragile items: 2 kg
+- Gripper opening range: 2 cm to 18 cm
+- Grip force modes: low, medium, high
+- High force mode should not be used on fragile items.

@@ -1,0 +1,7 @@
+Part 1: Computer Vision Module (OpenCV)
+
+In this module, I implemented a basic object detection pipeline using OpenCV to detect common warehouse objects such as boxes, packages, and pallets. Since the assignment required using at least one classical computer vision technique, I used edge detection and contour analysis. The pipeline starts by resizing the input image to a fixed size for consistent processing. Then the image is converted into grayscale and smoothed using Gaussian Blur to reduce noise. After that, I applied a sharpening filter to enhance edges, which improves boundary detection.
+
+Next, Canny edge detection is used to extract strong object boundaries. Since Canny often produces broken edges, dilation is applied to connect fragmented boundaries. After preprocessing, contours are extracted from the dilated edge map. Each contour is filtered using conditions such as minimum area and minimum width/height to remove noise and irrelevant small shapes.
+
+For every valid contour, I compute a bounding box using cv2.boundingRect(). I also calculate approximate dimensions in pixels (width and height) and center coordinates (cx, cy). These results are displayed on the output image using rectangles, center points, and text labels. The system works for both images and videos by applying the same detection logic frame-by-frame. Although this approach is not as robust as deep learning models, it provides a functional prototype for warehouse object localization.

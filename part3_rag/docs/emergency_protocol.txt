@@ -1,0 +1,5 @@
+Emergency Protocol
+- If emergency stop is pressed, robot must stop immediately.
+- All motors should enter safe idle mode.
+- Operator must reset emergency stop before resuming tasks.
+- Log emergency events for diagnostics.

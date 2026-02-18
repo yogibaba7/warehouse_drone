@@ -1,0 +1,5 @@
+Battery Maintenance
+- Charge robot battery to 100% before long shifts.
+- Avoid running battery below 10%.
+- Battery health check should be performed weekly.
+- Replace battery if capacity drops below 70%.

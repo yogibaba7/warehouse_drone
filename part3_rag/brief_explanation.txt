@@ -1,0 +1,9 @@
+Part 3: Retrieval-Augmented Generation (RAG)
+
+In this module, I built a simple Retrieval-Augmented Generation (RAG) pipeline for warehouse robotics documentation. The purpose of this system is to answer natural language queries by retrieving relevant technical information from a knowledge base. I created a small knowledge base consisting of 10–15 text documents. These documents include handling instructions, safety protocols, equipment specifications, and troubleshooting guides.
+
+The pipeline works in three stages. First, all documents are loaded and split into smaller overlapping chunks. Chunking is important because retrieval works better when the content is broken into meaningful pieces instead of using full documents. Second, each chunk is converted into an embedding representation using a sentence-transformer model. These embeddings are stored and used for similarity search.
+
+When a user asks a query, the query is embedded and compared against all stored chunk embeddings. The top-k most relevant chunks are retrieved using cosine similarity. Finally, the system generates a response by summarizing and formatting the retrieved context into a final answer. This ensures that the response is grounded in the documentation instead of being random.
+
+The final deliverable includes the RAG code, the synthetic documents, and a demo script that runs 3–5 example queries and saves the answers in a text file.
